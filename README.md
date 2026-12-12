@@ -11,4 +11,5 @@ Stable releases appear under **Settings → Updates**. To try a beta, enable the
 Once installed, open **Button+ Studio** in the Home Assistant sidebar. Use **Configuration → Firmware → Firmware updates** to check for signed network updates for a paired panel. Button+ Studio Desktop provides USB installation and recovery.
 
 - [Button+ Studio and Quick Start](https://github.com/matiediep/buttonplus-studio)
+- [Current Button+ Studio release for Homey (Test)](https://homey.app/nl-nl/app/nl.tielemanbeheer.buttonplus.studio/test/)
 - [Report an issue with Button+ Studio](https://github.com/matiediep/buttonplus-studio/issues)
