@@ -4,7 +4,23 @@ Button+ Studio lets you design screens for a Button+ panel and connect them to H
 
 ## Install and update
 
-In Home Assistant 2026.11 or later, open **Settings → Marketplace**, choose **Add from link** and enter `https://github.com/matiediep/buttonplus-studio-home-assistant`. Connect GitHub if prompted. Open Button+ Studio and choose **Install**. Existing Button+ Studio configurations use the same integration domain and can keep their existing setup.
+### Install from Home Assistant Marketplace
+
+Use these steps on Home Assistant 2026.11 or later.
+
+1. Open **Settings → Marketplace** and select **Add from link**.
+2. Paste the following repository URL into **GitHub link**.
+
+   ```text
+   https://github.com/matiediep/buttonplus-studio-home-assistant
+   ```
+
+3. Select **Add**. Connect your GitHub account if prompted, then retry. If Marketplace asks for a type, choose **Integration**.
+4. Open **Button+ Studio** in Marketplace and select **Install**. For a first installation, follow the setup prompt.
+
+If you already use Button+ Studio, your existing configuration can be used after installing through Marketplace.
+
+### Updates and manual installation
 
 Stable releases appear under **Settings → Updates**. To try a beta, enable the **Pre-release** entity on the Button+ Studio Marketplace device page and turn on the switch. Apply the offered update from **Settings → Updates**, then restart Home Assistant. For manual installation, download `ButtonPlus-Studio-Home-Assistant.zip` from the [GitHub releases](https://github.com/matiediep/buttonplus-studio-home-assistant/releases). Starting with 0.1.275, extract it directly into `custom_components/buttonplus_studio` so that `manifest.json` and the `www` folder are immediately inside it. In older archives, copy the contents of the bundled `custom_components/buttonplus_studio` directory.
 
