@@ -1,7 +1,7 @@
 {
   "domain": "buttonplus_studio",
   "name": "Button+ Studio",
-  "version": "0.1.275",
+  "version": "0.1.277",
   "config_flow": true,
   "dependencies": [
     "dhcp",
@@ -10,7 +10,7 @@
     "websocket_api"
   ],
   "after_dependencies": ["mqtt"],
-  "documentation": "https://github.com/matiediep/buttonplus-alternative-firmware-homey-standalone",
+  "documentation": "https://github.com/matiediep/buttonplus-studio/tree/main/home-assistant-studio/native",
   "iot_class": "local_push",
   "requirements": [
     "pycryptodome>=3.24.1,<4",
