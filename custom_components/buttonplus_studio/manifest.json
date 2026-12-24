@@ -1,11 +1,12 @@
 {
   "domain": "buttonplus_studio",
   "name": "Button+ Studio",
-  "version": "0.1.296",
+  "version": "0.1.301",
   "config_flow": true,
   "dependencies": [
     "dhcp",
     "http",
+    "network",
     "panel_custom",
     "websocket_api"
   ],
